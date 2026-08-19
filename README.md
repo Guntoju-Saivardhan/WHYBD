@@ -1,24 +1,34 @@
-# WHYBD — daily Android app
+# WHYBD — Daily Productivity & Reminder App
 
-This project packages the original mobile HTML experience as an Android WebView app and upgrades it for daily use.
+WHYBD is a lightweight Android app that packages a daily productivity dashboard and time-tracking experience into a native Android WebView container. It blends web-based task management with native background reminders and notifications.
 
-## Included
-- Original WHYBD UI and interactions
-- Persistent app data using WebView local storage
-- Native Android notification bridge
-- Background reminder checker so scheduled reminders can fire when the app is not open
-- Android 13+ notification permission request
-- Portrait-first mobile experience
-- Backup/restore already present in the original UI
+## Features
 
-## Open in Android Studio
-1. Extract the ZIP.
-2. Open the `WHYBD` folder in Android Studio.
-3. Let Gradle sync.
-4. Run on an Android phone or emulator.
+* **Daily Dashboard:** View progress, active tasks, current focus, and upcoming reminders at a glance.
+* **Background Reminders:** Includes a native Android notification bridge and background checker so alerts fire even when the app is closed.
+* **Smart Time Tracking:** Features 12-hour AM/PM formatting and input validation (prevents invalid end times and midnight clock overlaps).
+* **Evening Review & Daily Goals:** Track custom goals, record end-of-day notes, and log mood entries by date.
+* **Data Backup:** Supports local data persistence along with full backup and restore options.
+* **Android 13+ Ready:** Pre-configured with native runtime notification permission handling.
 
-## Important
-The app is intentionally kept close to the supplied HTML rather than being redesigned. The next development pass can add a custom launcher icon, onboarding, daily goals, recurring reminders, calendar integration, and a native database if desired.
+## Tech Stack
+
+* **Language:** Java (Android Native)
+* **UI/Frontend:** Embedded HTML, CSS, JavaScript (WebView)
+* **Build Tool:** Gradle
+
+## Getting Started
+
+1. Clone or download this repository.
+2. Open **Android Studio** and select **Open**, then choose the `WHYBD` directory.
+3. Allow Gradle to sync dependencies.
+4. Run the project on an Android emulator or physical device.
+
+## Roadmap
+
+* Add custom launcher icons and a guided onboarding flow.
+* Integrate recurring reminders and system calendar sync.
+* Migrate web local storage to a native SQLite/Room database.
 
 
 ## Recent fixes
